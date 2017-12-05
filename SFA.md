@@ -1,5 +1,6 @@
-# Developer Documentation
+# SFA Developer Documentation
 ### [Home](https://github.com/chameera01/sfa-android/wiki/sfa)
+### Upload Data
 #### call UploadTables class (ManualSync.java) <br/> 
 ````java
 
